@@ -1,0 +1,6 @@
+{
+  "Name": "Generate_Yearly_Reports_Dispatcher_REF",
+  "ProjectType": "Process",
+  "Description": "Dispatcher Project",
+  "MainFile": "Main.xaml"
+}

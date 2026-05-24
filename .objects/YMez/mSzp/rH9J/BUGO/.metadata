@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Element",
+  "Type": "Element",
+  "Id": "BUGOXMjT_Umw_R67NMabhg",
+  "Reference": "JecvvwpZJk2xJHYGbq5-xg/BUGOXMjT_Umw_R67NMabhg",
+  "ParentRef": "JecvvwpZJk2xJHYGbq5-xg/rH9JpriuU0-iVY5ao7dcVw",
+  "Created": "2026-05-08T08:37:53.5501657Z",
+  "Updated": "2026-05-08T08:37:53.5501657Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Generate_Yearly_Reports_Dispatcher_REF",
+  "projectId": "3a6d3926-195c-4fe8-9f18-987b1494c697",
+  "description": "Dispatcher Project",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Excel.Activities": "[3.5.1]",
+    "UiPath.System.Activities": "[26.2.4]",
+    "UiPath.Testing.Activities": "[25.10.2]",
+    "UiPath.UIAutomation.Activities": "[26.4.0-preview]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.192.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "6078c1a1-ce21-4720-a7eb-5ba6331d9425",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Framework\\Tests\\GetTransactionDataTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "3e280bde-17d6-44cf-a4e6-c9a855ae4590",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Framework\\Tests\\InitAllApplicationsTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "6a47a4b9-7119-4a44-83c5-100eec77e64b",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Framework\\Tests\\InitAllSettingsTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "54d56c9d-6e6e-4aa8-b0c2-3906ff69c840",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Framework\\Tests\\MainTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "60150dba-b114-4197-bf9d-80d52168bcb2",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Framework\\Tests\\ProcessTestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "5f605026-968d-42f3-86ef-b0d158cece53",
+        "testCaseType": "TestCase",
+        "executionTemplateType": "Local",
+        "fileName": "Framework\\Tests\\WorkflowTestCaseTemplate.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "701e3c49-ff41-4730-9586-f49f60e5a27d",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

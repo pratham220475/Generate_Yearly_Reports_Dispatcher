@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ACME System 1 - ",
+  "Type": "Screen",
+  "Id": "rH9JpriuU0-iVY5ao7dcVw",
+  "Reference": "JecvvwpZJk2xJHYGbq5-xg/rH9JpriuU0-iVY5ao7dcVw",
+  "ParentRef": "JecvvwpZJk2xJHYGbq5-xg/mSzpYJRDuUyNG7y5JSBicw",
+  "Created": "2026-05-07T08:11:35.706937Z",
+  "Updated": "2026-05-07T08:11:35.706937Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
